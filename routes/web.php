@@ -21,6 +21,10 @@ Route::get('/main', function () {
 
 });
 
+Route::get('/ping', function () {
+    return response()->json(['status' => 'pong']);
+});
+
 Route::post('/sendmail', function (Request $request) {
 
     $email = $request->input('email');
